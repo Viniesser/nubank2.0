@@ -1,0 +1,35 @@
+name: nubank_clone_app
+description: A new Flutter project.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.1.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^6.1.0
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/logo_app.png
+    - assets/images/circulo_fundo.png
+    - assets/images/icone_pix.png
+    - assets/images/icone_pagamento.png
+    - assets/images/icone_transferencia.png
+    - assets/images/icone_deposito.png
+    - assets/images/icone_credito.png
+    - assets/images/icone_visibilidade.png
+    - assets/images/icone_suporte.png
+    - assets/images/icone_indicacao.png
+    - assets/images/cartoes_usuario.png
